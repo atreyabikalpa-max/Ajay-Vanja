@@ -1,0 +1,6 @@
+# robots.txt for Dr. Ajay Nainawasti, MBBS Portfolio
+User-agent: *
+Allow: /
+
+# Sitemap location (update domain once deployed to your production URL)
+Sitemap: https://drajaynainawasti.com.np/sitemap.xml

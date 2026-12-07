@@ -1,0 +1,16 @@
+{
+  "name": "Dr. Ajay Nainawasti, MBBS — Medical Portfolio",
+  "short_name": "Dr. Ajay N.",
+  "description": "Official medical portfolio of Dr. Ajay Nainawasti, MBBS (NMC #41972) — Medical Officer at Dumre Basic Hospital, Nepal.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f2f2ef",
+  "theme_color": "#141414",
+  "icons": [
+    {
+      "src": "assets/icons/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}

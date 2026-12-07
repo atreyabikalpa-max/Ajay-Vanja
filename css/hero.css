@@ -1,0 +1,379 @@
+/* ==========================================================================
+   css/hero.css — Full-Screen Operating Theatre Landing Page & 3-Column Grid
+   ========================================================================== */
+
+.hero-landing {
+  position: relative;
+  height: 100svh;
+  min-height: 660px;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  background-color: #161a1e;
+  color: #f7f7f4;
+  overflow: hidden;
+}
+
+/* Full-Viewport Photograph Layer */
+.hero-bg-media {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  width: 100%;
+  height: 100%;
+}
+
+.hero-bg-media picture,
+.hero-bg-img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 28%;
+}
+
+/* Subtle Vignette for Crisp Typography Contrast while Preserving Center Subject */
+.hero-scrim {
+  pointer-events: none;
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  background:
+    radial-gradient(
+      circle at 46% 48%,
+      rgba(12, 15, 18, 0.02) 0%,
+      rgba(12, 15, 18, 0.28) 68%,
+      rgba(10, 12, 16, 0.56) 100%
+    ),
+    linear-gradient(
+      180deg,
+      rgba(10, 12, 16, 0.42) 0%,
+      rgba(10, 12, 16, 0.04) 30%,
+      rgba(10, 12, 16, 0.08) 72%,
+      rgba(10, 12, 16, 0.58) 100%
+    );
+}
+
+/* Reference-Inspired 3-Column Architectural Hairline Grid */
+.hero-grid-overlay {
+  pointer-events: none;
+  position: absolute;
+  inset: 0;
+  z-index: 2;
+}
+
+.grid-vline {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  width: 1px;
+  background: rgba(255, 255, 255, 0.13);
+}
+.grid-vline-1 {
+  left: 33.3333%;
+}
+.grid-vline-2 {
+  left: 66.6667%;
+}
+
+.grid-hline {
+  position: absolute;
+  left: 0;
+  right: 0;
+  height: 1px;
+  background: rgba(255, 255, 255, 0.09);
+}
+.grid-hline-1 {
+  top: 39%;
+}
+.grid-hline-2 {
+  top: 78%;
+}
+
+.grid-cross {
+  position: absolute;
+  transform: translate(-50%, -50%);
+  font-family: var(--font-mono);
+  font-size: 11px;
+  color: rgba(255, 255, 255, 0.38);
+}
+.grid-cross-1 {
+  left: 33.3333%;
+  top: 39%;
+}
+.grid-cross-2 {
+  left: 66.6667%;
+  top: 39%;
+}
+
+/* Top Header Bar */
+.hero-header {
+  position: relative;
+  z-index: 20;
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 20px;
+  padding: 30px 42px 0;
+}
+
+/* (A)[N] Geometric Monogram */
+.monogram-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 3px;
+  transition: transform 0.25s ease;
+}
+.monogram-badge:hover {
+  transform: translateY(-1px);
+}
+.mono-circle,
+.mono-square {
+  width: 35px;
+  height: 35px;
+  border: 1.6px solid rgba(255, 255, 255, 0.92);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 15px;
+  font-weight: 600;
+  letter-spacing: -0.02em;
+  color: #ffffff;
+  background: rgba(15, 18, 22, 0.22);
+  backdrop-filter: blur(6px);
+  -webkit-backdrop-filter: blur(6px);
+}
+.mono-circle {
+  border-radius: 9999px;
+}
+.mono-square {
+  border-radius: 7px;
+}
+
+.hero-meta {
+  margin-top: 12px;
+  font-size: 13px;
+  line-height: 1.44;
+  font-weight: 500;
+  letter-spacing: -0.01em;
+  color: #f7f7f4;
+  text-shadow: 0 1px 10px rgba(0, 0, 0, 0.45);
+}
+.hero-meta .sep {
+  color: rgba(255, 255, 255, 0.55);
+  font-weight: 400;
+}
+.hero-nmc-pill {
+  margin-top: 5px;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-family: var(--font-mono);
+  font-size: 11.5px;
+  color: rgba(255, 255, 255, 0.9);
+}
+
+/* Top-Right Navigation & Direct WhatsApp CTA */
+.hero-nav-wrap {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.hero-nav {
+  display: flex;
+  align-items: center;
+  gap: 22px;
+  padding: 8px 18px;
+  border-radius: 9999px;
+  background: rgba(15, 18, 22, 0.32);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  font-size: 12.5px;
+  font-weight: 500;
+  color: rgba(255, 255, 255, 0.85);
+}
+.hero-nav a {
+  transition: color 0.2s ease;
+}
+.hero-nav a:hover {
+  color: #ffffff;
+}
+
+.btn-whatsapp-top {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  padding: 9px 16px;
+  border-radius: 9999px;
+  background: var(--whatsapp);
+  color: #ffffff;
+  font-size: 12.5px;
+  font-weight: 600;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.28);
+  transition: all 0.22s ease;
+}
+.btn-whatsapp-top:hover {
+  background: var(--whatsapp-dark);
+  transform: translateY(-1px);
+}
+
+/* Symmetrical 3-Column Hero Stage */
+.hero-stage {
+  position: relative;
+  z-index: 10;
+  flex: 1;
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  align-items: stretch;
+  width: 100%;
+  padding: 0 24px 28px;
+}
+
+.hero-col-left,
+.hero-col-right {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-between;
+  padding: 5vh 16px 5vh;
+}
+
+.role-star-block {
+  text-align: center;
+  text-shadow: 0 2px 14px rgba(0, 0, 0, 0.55);
+}
+.role-title {
+  font-size: 15px;
+  font-weight: 500;
+  letter-spacing: -0.01em;
+  color: #ffffff;
+}
+.role-star {
+  display: block;
+  margin-top: 6px;
+  font-size: 12px;
+  line-height: 1;
+  color: #ffffff;
+}
+.role-sub {
+  display: block;
+  margin-top: 6px;
+  font-family: var(--font-mono);
+  font-size: 10.5px;
+  text-transform: uppercase;
+  letter-spacing: 0.13em;
+  color: rgba(255, 255, 255, 0.68);
+}
+
+/* Handwritten Fountain-Pen Signature */
+.signature-box {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  cursor: pointer;
+  margin-bottom: 5vh;
+  filter: drop-shadow(0 2px 12px rgba(0, 0, 0, 0.55));
+}
+.signature-svg {
+  width: 240px;
+  height: auto;
+  overflow: visible;
+  color: #ffffff;
+}
+.signature-stroke {
+  stroke-dasharray: 1200;
+  stroke-dashoffset: 0;
+  animation: drawInk 2.3s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}
+@keyframes drawInk {
+  0% {
+    stroke-dashoffset: 1200;
+    opacity: 0.2;
+  }
+  15% {
+    opacity: 1;
+  }
+  100% {
+    stroke-dashoffset: 0;
+    opacity: 1;
+  }
+}
+.signature-caption {
+  margin-top: 5px;
+  font-family: var(--font-mono);
+  font-size: 10.5px;
+  letter-spacing: 0.09em;
+  color: rgba(255, 255, 255, 0.78);
+}
+
+.hero-col-center {
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  align-items: center;
+  padding-bottom: 6px;
+}
+
+/* Subtle Lead-II ECG Trace */
+.ecg-counterbalance {
+  margin-bottom: 5vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+  filter: drop-shadow(0 2px 10px rgba(0, 0, 0, 0.5));
+}
+.ecg-svg {
+  width: 195px;
+  height: 36px;
+}
+.ecg-sweep {
+  stroke-dasharray: 520;
+  animation: ecgAnim 3.8s linear infinite;
+}
+@keyframes ecgAnim {
+  0% {
+    stroke-dashoffset: 520;
+  }
+  100% {
+    stroke-dashoffset: 0;
+  }
+}
+.ecg-caption {
+  font-family: var(--font-mono);
+  font-size: 10px;
+  text-transform: uppercase;
+  letter-spacing: 0.16em;
+  color: rgba(255, 255, 255, 0.74);
+}
+
+/* Credential Ticker Strip */
+.credential-strip {
+  background: var(--ink);
+  color: var(--bg-paper);
+  padding: 13px 24px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+  overflow-x: auto;
+}
+.credential-strip-inner {
+  max-width: 1240px;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  white-space: nowrap;
+  font-family: var(--font-mono);
+  font-size: 11px;
+  text-transform: uppercase;
+  letter-spacing: 0.15em;
+}
+.credential-strip .star-sep {
+  color: rgba(255, 255, 255, 0.28);
+}
+.credential-strip .highlight-nmc {
+  color: #6ee7b7;
+}
